@@ -1,5 +1,8 @@
-I am on my way to passing the
+<<<<<<< HEAD
 DevNet DEVASC exam
+=======
+NetAcad DEVASC exam
+>>>>>>> test
 I am beginning to understand
 Git!
 This text was added
